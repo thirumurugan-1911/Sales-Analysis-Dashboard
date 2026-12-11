@@ -260,6 +260,16 @@ git push -u origin main
 
 ---
 
+## 👤 Author Information
+
+**Name:** Thirumurugan B  
+**GitHub:** https://github.com/thirumurugan-1911  
+**LinkedIn:** https://www.linkedin.com/in/thirumurugan-b-302800380                                                                                          
+**Email:** thiru191127@gmail.com  
+
+---
+
+
 ## 📄 License
 
 This project is open-source and available for educational and internship submission purposes.
